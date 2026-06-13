@@ -1,0 +1,38 @@
+[
+  {
+    "domain": "nuvio.com",
+    "client_name": "Nuvio Bank",
+    "icp": "Tier-1 Fintech",
+    "nightmare": "fraud slips through",
+    "priority_complaint_keywords": ["fraud not caught", "chargeback", "missed fraud", "false negative"],
+    "contact_name": "Sarah Chen",
+    "contact_role": "Head of Risk Ops"
+  },
+  {
+    "domain": "paylater.io",
+    "client_name": "PayLater",
+    "icp": "Tier-1 Fintech",
+    "nightmare": "fraud slips through",
+    "priority_complaint_keywords": ["fraud not caught", "chargeback", "missed fraud", "false negative"],
+    "contact_name": "James Wright",
+    "contact_role": "VP Payments"
+  },
+  {
+    "domain": "markethive.com",
+    "client_name": "MarketHive",
+    "icp": "Marketplace",
+    "nightmare": "good users blocked",
+    "priority_complaint_keywords": ["blocked", "false positive", "legitimate users", "can't transact", "GMV"],
+    "contact_name": "Dana Khoury",
+    "contact_role": "Head of Trust & Safety"
+  },
+  {
+    "domain": "coinledger.io",
+    "client_name": "CoinLedger",
+    "icp": "Crypto",
+    "nightmare": "unclear reason codes",
+    "priority_complaint_keywords": ["reason code", "explain", "compliance", "audit", "regulator", "why blocked"],
+    "contact_name": "Alex Petrov",
+    "contact_role": "Chief Compliance Officer"
+  }
+]
